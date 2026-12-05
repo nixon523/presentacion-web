@@ -1,0 +1,24 @@
+:root {
+  --navy: #0F3D5E;
+  --navy-2: #5B7C99;
+  --navy-deep: #0F3D5E;
+  --aqua: #4FA39A;
+  --aqua-light: #A6CEC6;
+  --gold: #C9A24B;
+  --mangrove: #4FA39A;
+  --ivory: #FCFBF7;
+  --light: #FCFBF7;
+  --white: #ffffff;
+  --ink: #0F3D5E;
+  --muted: #5B7C99;
+  --line: rgba(16, 39, 55, 0.12);
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  --shadow: 0 18px 48px rgba(8, 36, 58, 0.09);
+  --shadow-hover: 0 24px 58px rgba(8, 36, 58, 0.15);
+  --container: 1320px;
+  --gutter: clamp(20px, 5vw, 64px);
+  --ease: cubic-bezier(.22, .61, .36, 1);
+  --duration: 260ms;
+}

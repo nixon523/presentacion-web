@@ -1,0 +1,15 @@
+/* Ajustes de la versión aislada: esta página no incluye la barra de navegación del sitio. */
+body {
+  background: #0F3D5E;
+}
+
+.farm-journey__stage,
+.farm-journey__rail {
+  top: 0;
+}
+
+@media (max-width: 700px) {
+  .farm-journey__stage {
+    top: 0;
+  }
+}

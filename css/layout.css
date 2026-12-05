@@ -1,0 +1,63 @@
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section {
+  padding-top: clamp(24px, 2vw, 32px);
+  padding-bottom: clamp(72px, 10vw, 128px);
+  scroll-margin-top: 69px;
+}
+
+.section--white {
+  background: var(--white);
+}
+
+.section--navy,
+.sanctuary {
+  color: var(--white);
+  background: var(--navy-deep);
+}
+
+.section-heading {
+  margin-bottom: clamp(40px, 6vw, 72px);
+}
+
+.section-heading--compact {
+  margin-top: clamp(56px, 8vw, 96px);
+  margin-bottom: 32px;
+}
+
+.section-heading--light em,
+.section-heading--light .lead {
+  color: var(--aqua-light);
+}
+
+.purpose-grid,
+.group-grid,
+.invest-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.purpose-grid,
+.group-grid,
+.invest-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+}
+
+.science-layout,
+.impact-layout,
+.contact-layout {
+  display: grid;
+  gap: clamp(32px, 5vw, 64px);
+}
+
+.footer-grid,
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}

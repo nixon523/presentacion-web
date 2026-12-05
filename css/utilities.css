@@ -1,0 +1,250 @@
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+@media (min-width: 640px) {
+  .footer-grid {
+    flex-direction: row;
+  }
+}
+
+@media (min-width: 768px) {
+  .nav__links {
+    display: flex;
+  }
+
+  .nav__burger {
+    display: none;
+  }
+
+  .science-layout {
+    grid-template-columns: 0.82fr 1.18fr;
+  }
+
+  .science-layout .section-heading {
+    grid-column: 1 / -1;
+  }
+
+  .impact-layout {
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+  }
+
+  .contact-layout {
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: start;
+  }
+}
+
+@media (min-width: 768px) and (max-height: 720px) {
+  .hero {
+    height: 100svh;
+    min-height: 100svh;
+  }
+
+  .hero__content {
+    padding-top: 68px;
+    padding-bottom: 96px;
+  }
+
+  .hero h1 {
+    max-width: 18ch;
+    font-size: clamp(3rem, 5.2vw, 5.25rem);
+  }
+
+  .hero__lead {
+    margin-bottom: 20px;
+  }
+
+  .impact-bar {
+    bottom: 24px;
+  }
+
+  .impact-bar div {
+    padding-block: 14px;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero__quick-nav {
+    max-width: 100%;
+  }
+
+  .hero__quick-nav span {
+    display: none;
+  }
+
+  .hero__quick-nav a {
+    padding-inline: 10px;
+  }
+
+  .contact-steps {
+    margin-inline: 0;
+  }
+
+  .hero {
+    min-height: 680px;
+    height: 92svh;
+  }
+
+  .hero-carousel__footer {
+    top: auto;
+    bottom: clamp(108px, 13vh, 110px);
+    width: auto;
+  }
+
+  .hero-carousel__controls {
+    gap: 3px;
+  }
+
+  .hero-carousel__controls button {
+    width: 32px;
+    height: 32px;
+  }
+
+  .hero-carousel__toggle {
+    width: 28px;
+    height: 28px;
+  }
+
+  .hero-carousel__dots button {
+    width: 20px;
+    height: 28px;
+    padding: 0;
+  }
+
+  .hero__content {
+    padding-bottom: 180px;
+  }
+
+  .impact-bar {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .impact-bar div {
+    padding-inline: 6px;
+  }
+
+  .impact-bar span {
+    font-size: 0.62rem;
+  }
+
+  .science-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .science-stats div {
+    min-height: 92px;
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .sanctuary-stage__heading {
+    top: 92px;
+    left: 24px;
+    width: min(78vw, 540px);
+  }
+
+  .sanctuary-stage__heading h2 {
+    max-width: 9ch;
+    font-size: clamp(2.6rem, 11vw, 4rem);
+  }
+
+  .globe-story-status {
+    display: none;
+  }
+
+  .globe-story-progress {
+    right: 24px;
+    bottom: 24px;
+    left: 24px;
+  }
+
+  .globe-fallback__sphere {
+    width: min(88vw, 82vh, 740px);
+  }
+
+  .sanctuary-story__step,
+  .sanctuary-story__step:nth-child(2) {
+    min-height: 100vh;
+    min-height: 100svh;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: end;
+    padding: 150px 20px 36px;
+  }
+
+  .sanctuary-story__panel,
+  .sanctuary-story__step:nth-child(2) .sanctuary-story__panel {
+    grid-column: 1;
+    justify-self: stretch;
+    width: min(100%, 540px);
+    margin: 0 auto;
+    padding: 24px 24px 26px;
+    border-radius: 20px;
+    background:
+      linear-gradient(145deg, rgba(5, 23, 36, 0.94), rgba(5, 23, 36, 0.8)),
+      radial-gradient(circle at 100% 0, rgba(79, 163, 154, 0.16), transparent 45%);
+    transform: translate3d(0, 28px, 0) scale(0.97);
+  }
+
+  .sanctuary-story__step.is-active .sanctuary-story__panel {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+
+  .sanctuary-story__index {
+    margin-bottom: 22px;
+    font-size: 3.25rem;
+  }
+
+  .sanctuary-story__step h3 {
+    margin-block: 10px 12px;
+    font-size: clamp(2rem, 8vw, 3rem);
+  }
+
+  .sanctuary-story__panel > p:not(.eyebrow, .sanctuary-story__index) {
+    font-size: 0.92rem;
+    line-height: 1.65;
+  }
+
+  .sanctuary-story__hint,
+  .sanctuary-story__action {
+    margin-top: 16px;
+  }
+
+  .sanctuary-video-grid,
+  .sanctuary-video--featured {
+    grid-template-columns: 1fr;
+  }
+
+  .sanctuary-video--featured {
+    grid-column: auto;
+  }
+
+  .impact-stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+
+  [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
+}
