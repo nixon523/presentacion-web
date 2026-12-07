@@ -1,7 +1,7 @@
-DEL ORIGEN AL MUNDO — Versión de presentación
-===============================================
+DE LA GRANJA AL TENEDOR (DEL ORIGEN AL MUNDO) — Versión de presentación
+=======================================================================
 
-Esta carpeta contiene únicamente el apartado "Del origen al mundo" del sitio de GMS.
+Esta carpeta contiene el apartado renovado "De la Granja al Tenedor" (10 etapas) del sitio de Grupo GMS.
 
 CÓMO ABRIRLO
 ------------

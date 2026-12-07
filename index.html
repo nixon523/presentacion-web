@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Del origen al mundo | GMS</title>
-  <meta name="description" content="Del origen al mundo: el recorrido del camarón desde el Golfo de Fonseca hasta su llegada a distintos mercados.">
+  <title>De la Granja al Tenedor | Grupo GMS</title>
+  <meta name="description" content="De la Granja al Tenedor: el recorrido del camarón de Grupo GMS desde el Golfo de Fonseca, su ciencia del sabor, sostenibilidad y llegada a las mesas del mundo.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Lora:wght@700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Lora:wght@700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/reset.css">
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
@@ -22,28 +22,141 @@
     <section class="section section--navy farm-journey" id="recorrido" data-farm-journey aria-labelledby="farm-journey-title">
       <div class="container">
         <header class="section-heading section-heading--light farm-journey__intro" data-reveal>
-          <p class="eyebrow eyebrow--light">Del origen al mundo</p>
-          <h2 id="farm-journey-title">Un ecosistema que avanza <em>etapa a etapa</em>.</h2>
-          <p class="lead">Un vistazo al camino del camarón: del Golfo de Fonseca al trabajo de nuestra gente y los mercados que nos conectan.</p>
+          <p class="eyebrow eyebrow--light">Grupo GMS · De la granja al tenedor</p>
+          <h2 id="farm-journey-title">Origen, ciencia y sostenibilidad <em>etapa a etapa</em>.</h2>
+          <p class="lead">Descubre por qué las aguas del Golfo de Fonseca, un santuario vivo y tecnología de clase mundial hacen del camarón de GMS un ingrediente único en el mundo.</p>
         </header>
+
         <div class="farm-journey__layout">
-          <aside class="farm-journey__stage" aria-label="Imágenes del recorrido integrado de GMS">
-            <div class="farm-journey__frame farm-journey__frame--earth" aria-hidden="true">
+          <aside class="farm-journey__stage" aria-label="Escenas visuales del recorrido De la Granja al Tenedor">
+            <div class="farm-journey__frame farm-journey__frame--earth">
+              <!-- 01 · El Origen -->
               <figure class="farm-journey__scene is-active" data-farm-scene="approach" aria-hidden="false">
-                <video data-farm-scroll-video muted playsinline preload="none" poster="img/earth-flight-poster.jpg" aria-label="Vuelo de Google Earth desde el espacio hasta la finca GMS">
+                <video data-farm-scroll-video muted playsinline preload="none" poster="img/earth-flight-poster.jpg" aria-label="Animación del globo terráqueo descendiendo hacia las fincas de GMS en el Golfo de Fonseca">
                   <source src="GMS.mp4" type="video/mp4">
                 </video>
               </figure>
+
+              <!-- 02 · La Granja -->
               <figure class="farm-journey__scene" data-farm-scene="origin" aria-hidden="true">
-                <video data-farm-scroll-video muted playsinline preload="none" poster="img/farm-origin-poster.jpg" aria-label="Toma de dron sobre las lagunas, aireadores y canales de la finca">
+                <video data-farm-scroll-video muted playsinline preload="none" poster="img/farm-origin-poster.jpg" aria-label="Toma aérea panorámica de lagunas, canales y aireadores en operación en GMS">
                   <source src="img/farm-origin-scroll.mp4" type="video/mp4">
                 </video>
               </figure>
-              <figure class="farm-journey__scene" data-farm-scene="harvest" aria-hidden="true">
-                <video data-farm-scroll-video muted playsinline preload="none" poster="img/farm-harvest-poster.jpg" aria-label="Equipo trabajando durante la cosecha de camarón">
-                  <source src="img/farm-harvest-scroll.mp4" type="video/mp4">
-                </video>
+
+              <!-- 03 · Camarones únicos en el mundo (Clímax) -->
+              <figure class="farm-journey__scene farm-journey__scene--interactive" data-farm-scene="science" aria-hidden="true">
+                <img class="farm-journey__macro-bg" src="img/camarones enteros.webp" alt="Fotografía macro de camarón fresco entero de GMS" width="1600" height="1067" loading="lazy" decoding="async">
+                <div class="farm-overlay-stage">
+                  <section class="farm-sensory-card" data-sensory-widget aria-label="Infografía interactiva de perfil sensorial y bioquímico">
+                    <header class="farm-sensory-card__header">
+                      <div class="farm-sensory-card__badges">
+                        <span class="farm-badge farm-badge--gold">Punto de inflexión · Etapa 03</span>
+                        <span class="farm-badge">ACS Food Science &amp; Technology</span>
+                      </div>
+                      <h4>Perfil sensorial y bioquímico del camarón GMS</h4>
+                    </header>
+
+                    <div class="farm-sensory-card__tabs" role="tablist" aria-label="Dimensiones científicas del sabor">
+                      <button type="button" class="farm-sensory-tab is-active" role="tab" aria-selected="true" data-sensory-tab="perfil">Perfil sensorial</button>
+                      <button type="button" class="farm-sensory-tab" role="tab" aria-selected="false" data-sensory-tab="dulzor">Dulzor (Aminoácidos)</button>
+                      <button type="button" class="farm-sensory-tab" role="tab" aria-selected="false" data-sensory-tab="estudio">13 Orígenes (GMP)</button>
+                    </div>
+
+                    <!-- Panel 1: Perfil Sensorial -->
+                    <div class="farm-sensory-panel is-active" role="tabpanel" data-sensory-panel="perfil">
+                      <div class="farm-sensory-grid">
+                        <div class="farm-radar-wrap" aria-hidden="true">
+                          <svg class="farm-radar" viewBox="0 0 220 200">
+                            <polygon class="farm-radar__ring" points="110,22 192,82 161,174 59,174 28,82"></polygon>
+                            <polygon class="farm-radar__ring" points="110,48 168,90 146,154 74,154 52,90"></polygon>
+                            <polygon class="farm-radar__ring" points="110,74 143,98 130,135 90,135 77,98"></polygon>
+                            <line class="farm-radar__axis" x1="110" y1="106" x2="110" y2="22"></line>
+                            <line class="farm-radar__axis" x1="110" y1="106" x2="192" y2="82"></line>
+                            <line class="farm-radar__axis" x1="110" y1="106" x2="161" y2="174"></line>
+                            <line class="farm-radar__axis" x1="110" y1="106" x2="59" y2="174"></line>
+                            <line class="farm-radar__axis" x1="110" y1="106" x2="28" y2="82"></line>
+                            <!-- Promedio referencia -->
+                            <polygon class="farm-radar__ref" points="110,56 154,92 140,147 82,145 64,92"></polygon>
+                            <!-- Camarón GMS -->
+                            <polygon class="farm-radar__gms" points="110,26 187,84 157,169 64,167 34,84"></polygon>
+                            <circle cx="110" cy="26" r="4" class="farm-radar__dot"></circle>
+                            <circle cx="187" cy="84" r="4" class="farm-radar__dot"></circle>
+                            <circle cx="157" cy="169" r="4" class="farm-radar__dot"></circle>
+                            <circle cx="64" cy="167" r="4" class="farm-radar__dot"></circle>
+                            <circle cx="34" cy="84" r="4" class="farm-radar__dot"></circle>
+                            <text x="110" y="14" text-anchor="middle">Dulzor</text>
+                            <text x="200" y="84" text-anchor="start">Umami</text>
+                            <text x="168" y="190" text-anchor="middle">Firmeza</text>
+                            <text x="52" y="190" text-anchor="middle">Jugosidad</text>
+                            <text x="20" y="84" text-anchor="end">Pureza</text>
+                          </svg>
+                        </div>
+                        <div class="farm-sensory-bars">
+                          <div class="farm-metric">
+                            <div class="farm-metric__head"><span>Dulzor natural (Glicina + Alanina)</span><strong>Sobresaliente</strong></div>
+                            <div class="farm-metric__bar"><i style="--metric-w: 95%"></i></div>
+                          </div>
+                          <div class="farm-metric">
+                            <div class="farm-metric__head"><span>Textura firme y mordida limpia</span><strong>Alta densidad</strong></div>
+                            <div class="farm-metric__bar"><i style="--metric-w: 93%"></i></div>
+                          </div>
+                          <div class="farm-metric">
+                            <div class="farm-metric__head"><span>Intensidad Umami (GMP estuarino)</span><strong>#1 Global</strong></div>
+                            <div class="farm-metric__bar farm-metric__bar--gold"><i style="--metric-w: 98%"></i></div>
+                          </div>
+                          <p class="farm-sensory-legend">
+                            <span><i class="swatch swatch--gms"></i>Camarón GMS (Honduras)</span>
+                            <span><i class="swatch swatch--ref"></i>Estándar comercial</span>
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Panel 2: Aminoácidos de Dulzor -->
+                    <div class="farm-sensory-panel" role="tabpanel" data-sensory-panel="dulzor" hidden>
+                      <div class="farm-kpi-row">
+                        <div class="farm-kpi-box farm-kpi-box--highlight">
+                          <span class="farm-kpi-box__tag">Dulzor directo</span>
+                          <strong>Glicina + Alanina</strong>
+                          <small>Aminoácidos libres estimulados por la mineralidad y salinidad del Golfo de Fonseca.</small>
+                        </div>
+                        <div class="farm-kpi-box">
+                          <span class="farm-kpi-box__tag">Dulzor y textura</span>
+                          <strong>884.4 <small>mg/100g</small></strong>
+                          <small>Prolina libre medida en músculo de <em>Litopenaeus vannamei</em> hondureño.</small>
+                        </div>
+                        <div class="farm-kpi-box">
+                          <span class="farm-kpi-box__tag">Base Umami</span>
+                          <strong>118.7 <small>mg/100g</small></strong>
+                          <small>Ácido glutámico natural que potencia la redondez en boca sin aditivos.</small>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Panel 3: Comparativa 13 Orígenes -->
+                    <div class="farm-sensory-panel" role="tabpanel" data-sensory-panel="estudio" hidden>
+                      <div class="farm-study-compare">
+                        <p class="farm-study-compare__intro">Concentración de <strong>GMP (Guanosín monofosfato)</strong> en camarón cocido entre 13 orígenes mundiales analizados (Chang &amp; Fang, 2024):</p>
+                        <div class="farm-metric">
+                          <div class="farm-metric__head"><span>Honduras · Golfo de Fonseca (S11)</span><strong>411 ± 8.3 mg/100g · TAV 4.7</strong></div>
+                          <div class="farm-metric__bar farm-metric__bar--gold"><i style="--metric-w: 100%"></i></div>
+                        </div>
+                        <div class="farm-metric">
+                          <div class="farm-metric__head"><span>Promedio global (13 orígenes)</span><strong>~235 mg/100g</strong></div>
+                          <div class="farm-metric__bar farm-metric__bar--muted"><i style="--metric-w: 57%"></i></div>
+                        </div>
+                        <div class="farm-metric">
+                          <div class="farm-metric__head"><span>Referencia Sudamérica (S13)</span><strong>216 ± 1.3 mg/100g · TAV 2.5</strong></div>
+                          <div class="farm-metric__bar farm-metric__bar--muted"><i style="--metric-w: 52.6%"></i></div>
+                        </div>
+                      </div>
+                    </div>
+                  </section>
+                </div>
               </figure>
+
+              <!-- 04 · Santuario de Vida -->
               <figure class="farm-journey__scene" data-farm-scene="habitat" aria-hidden="true">
                 <div class="farm-journey__sequence">
                   <img class="is-active" data-farm-visual-frame="habitat-crab-close" src="img/journey-habitat-crab-close.webp" alt="Cangrejo del estero entre el lodo y las raíces" width="1800" height="1200" loading="lazy" decoding="async" aria-hidden="false">
@@ -51,176 +164,376 @@
                   <img data-farm-montage="bottom-left" src="img/journey-habitat-crabs-02.webp" alt="Cangrejos en el suelo del humedal" width="1800" height="1200" loading="lazy" decoding="async" aria-hidden="true">
                   <img data-farm-montage="top-right" src="img/journey-habitat-iguana.webp" alt="Iguana entre la vegetación del santuario" width="1440" height="960" loading="lazy" decoding="async" aria-hidden="true">
                   <img data-farm-montage="middle-left" src="img/journey-habitat-piches.webp" alt="Piches en el entorno de la finca" width="1440" height="960" loading="lazy" decoding="async" aria-hidden="true">
-                  <img data-farm-visual-frame="habitat-birds" src="img/journey-habitat-birds.webp" alt="Aves silvestres del humedal" width="1440" height="960" loading="lazy" decoding="async" aria-hidden="true">
+                  <img data-farm-visual-frame="habitat-birds" src="img/journey-habitat-birds.webp" alt="Aves silvestres del humedal en el corredor de biodiversidad" width="1440" height="960" loading="lazy" decoding="async" aria-hidden="true">
                   <img data-farm-montage="top-center" data-farm-featured-for="habitat-birds" src="img/finca-garza-azul.webp" alt="Garza azul en el santuario" width="1800" height="1012" loading="lazy" decoding="async" aria-hidden="true">
                   <img data-farm-montage="bottom-right" src="img/finca-playero.webp" alt="Playero en el humedal" width="1800" height="1200" loading="lazy" decoding="async" aria-hidden="true">
                   <img data-farm-montage="middle-right" src="img/finca-ciguena-cuello-oscuro.webp" alt="Cigüeña de cuello oscuro en el santuario" width="1800" height="1200" loading="lazy" decoding="async" aria-hidden="true">
-                  <img data-farm-visual-frame="habitat-protection" src="img/rotulo que indica la prohibicion de tala, caza y quema, al fondo de la imagen esta una garza - foto perfecta para demostrar el cuidado de fauna.jpg" alt="Rótulo que prohíbe la tala, la caza y la quema, con una garza al fondo" width="1800" height="1200" loading="lazy" decoding="async" aria-hidden="true">
+                  <img data-farm-visual-frame="habitat-protection" src="img/rotulo que indica la prohibicion de tala, caza y quema, al fondo de la imagen esta una garza - foto perfecta para demostrar el cuidado de fauna.jpg" alt="Rótulo que confirma cero tala, cero caza y cero quema, con una garza silvestre al fondo" width="1800" height="1200" loading="lazy" decoding="async" aria-hidden="true">
                 </div>
               </figure>
+
+              <!-- 05 · El Corredor Azul -->
               <figure class="farm-journey__scene" data-farm-scene="estuary" aria-hidden="true">
                 <div class="farm-journey__sequence">
-                  <img class="is-active" data-farm-visual-frame="estuary-corridor" src="img/mangrove-corridor.webp" alt="Canal de agua que atraviesa el corredor de manglar" width="1800" height="1200" loading="lazy" decoding="async" aria-hidden="false">
-                  <video class="is-active" data-farm-scroll-video muted playsinline preload="none" poster="img/mangrove-corridor-poster.jpg" aria-label="Video aéreo del cuarto Estero y su corredor de manglares" aria-hidden="true">
+                  <img class="is-active" data-farm-visual-frame="estuary-corridor" src="img/mangrove-corridor.webp" alt="Canal de marea atravesando el corredor verde de manglar" width="1800" height="1200" loading="lazy" decoding="async" aria-hidden="false">
+                  <video class="is-active" data-farm-scroll-video muted playsinline preload="none" poster="img/mangrove-corridor-poster.jpg" aria-label="Toma aérea del canal de agua atravesando el corredor verde de manglar" aria-hidden="true">
                     <source src="img/mangrove-corridor-scroll.mp4" type="video/mp4">
                   </video>
                 </div>
               </figure>
+
+              <!-- 06 · Regeneración · Proyecto Mangle -->
               <figure class="farm-journey__scene" data-farm-scene="mangroves" aria-hidden="true">
                 <div class="farm-journey__sequence">
-                  <img class="is-active" data-farm-visual-frame="mangroves-care" src="img/manglares4 - aqui hay un rotulo que indica que la empresa cuida manglares - esta imagen seria la principal.webp" alt="Rótulo sobre el cuidado de los manglares entre las raíces" width="1600" height="1067" loading="lazy" decoding="async" aria-hidden="false">
-                  <img data-farm-montage="top-left" data-farm-featured-for="mangroves-care" src="img/journey-habitat-mangrove.webp" alt="Vegetación de manglar junto a una laguna" width="1440" height="960" loading="lazy" decoding="async" aria-hidden="true">
-                  <img data-farm-montage="bottom-left" data-farm-featured-for="mangroves-planting-02" src="img/Siembra de mangles1.jpeg" alt="Equipo del Proyecto Mangle reunido junto al humedal" width="1280" height="960" loading="lazy" decoding="async" aria-hidden="true">
-                  <img data-farm-visual-frame="mangroves-planting-02" src="img/Siembra de mangles2.jpeg" alt="Colaboradores sembrando mangles entre las raíces" width="960" height="1280" loading="lazy" decoding="async" aria-hidden="true">
-                  <img data-farm-montage="bottom-right" src="img/siembra de mangles3.webp" alt="Jornada de siembra de mangles en el estero" width="960" height="1280" loading="lazy" decoding="async" aria-hidden="true">
+                  <img class="is-active" data-farm-visual-frame="mangroves-care" src="img/manglares4 - aqui hay un rotulo que indica que la empresa cuida manglares - esta imagen seria la principal.webp" alt="Rótulo de zona de siembra y cuidado de manglares entre las raíces" width="1600" height="1067" loading="lazy" decoding="async" aria-hidden="false">
+                  <img data-farm-montage="top-left" data-farm-featured-for="mangroves-care" src="img/journey-habitat-mangrove.webp" alt="Bosque de manglar junto a una laguna del Golfo de Fonseca" width="1440" height="960" loading="lazy" decoding="async" aria-hidden="true">
+                  <img data-farm-montage="bottom-left" data-farm-featured-for="mangroves-planting-02" src="img/siembra-mangles-gms.jpg" alt="Equipo del Proyecto Mangle de GMS, MACSA y COEXMAR reunido junto al humedal" width="1280" height="960" loading="lazy" decoding="async" aria-hidden="true">
+                  <img data-farm-visual-frame="mangroves-planting-02" src="img/Siembra de mangles2.jpeg" alt="Manos trabajando entre las raíces durante la siembra de mangles" width="960" height="1280" loading="lazy" decoding="async" aria-hidden="true">
+                  <img data-farm-montage="bottom-right" src="img/siembra de mangles3.webp" alt="Jornada de restauración de bordes costeros y siembra de plántulas" width="960" height="1280" loading="lazy" decoding="async" aria-hidden="true">
                 </div>
               </figure>
+
+              <!-- 07 · Gente del Golfo -->
               <figure class="farm-journey__scene" data-farm-scene="community" aria-hidden="true">
                 <div class="farm-journey__sequence">
-                  <img class="is-active" data-farm-visual-frame="community-lancheros-01" src="img/lancheros-1.webp" alt="Lancheros navegando por el estero" width="1600" height="1067" loading="lazy" decoding="async" aria-hidden="false">
+                  <img class="is-active" data-farm-visual-frame="community-lancheros-01" src="img/lancheros-1.webp" alt="Lancheros navegando el estero en el Golfo de Fonseca" width="1600" height="1067" loading="lazy" decoding="async" aria-hidden="false">
                   <img data-farm-visual-frame="community-lancheros-02" src="img/lancheros-2.webp" alt="Pescadores artesanales en una lancha del Golfo de Fonseca" width="1600" height="1067" loading="lazy" decoding="async" aria-hidden="true">
                 </div>
                 <div class="farm-journey__community-mark">
-                  <img src="img/fundesur.jpg" alt="Logotipo de FUNDESUR" width="447" height="447" loading="lazy" decoding="async">
+                  <img src="img/fundesur.jpg" alt="Sello de FUNDESUR" width="447" height="447" loading="lazy" decoding="async">
                 </div>
               </figure>
+
+              <!-- 08 · La Cosecha -->
+              <figure class="farm-journey__scene" data-farm-scene="harvest" aria-hidden="true">
+                <video data-farm-scroll-video muted playsinline preload="none" poster="img/farm-harvest-poster.jpg" aria-label="Equipo GMS realizando cosecha controlada en laguna con cadena de frío">
+                  <source src="img/farm-harvest-scroll.mp4" type="video/mp4">
+                </video>
+              </figure>
+
+              <!-- 09 · Transformación · MACSA -->
               <figure class="farm-journey__scene" data-farm-scene="processing" aria-hidden="true">
-                <video data-farm-scroll-video muted playsinline preload="none" poster="img/farm-processing-poster.jpg" aria-label="Camarón recorriendo una banda de procesamiento en MACSA">
+                <video data-farm-scroll-video muted playsinline preload="none" poster="img/farm-processing-poster.jpg" aria-label="Líneas de procesamiento y empaque de precisión en planta MACSA">
                   <source src="img/farm-processing-scroll.mp4" type="video/mp4">
                 </video>
               </figure>
-              <figure class="farm-journey__scene" data-farm-scene="science" aria-hidden="true">
-                <img src="img/camarones enteros.webp" alt="" width="1600" height="1067" loading="lazy" decoding="async">
-              </figure>
-              <figure class="farm-journey__scene" data-farm-scene="market" aria-hidden="true">
-                <img src="img/shrimp-rings.jpeg" alt="" width="1600" height="1067" loading="lazy" decoding="async">
+
+              <!-- 10 · Del Sur de Honduras a tu Tenedor -->
+              <figure class="farm-journey__scene farm-journey__scene--interactive" data-farm-scene="market" aria-hidden="true">
+                <img class="farm-journey__macro-bg" src="img/gourmet-shrimp-dish.jpg" alt="Emplatado gastronómico gourmet de camarón Grupo GMS" width="1600" height="1067" loading="lazy" decoding="async">
+                <div class="farm-overlay-stage">
+                  <section class="farm-global-card" data-global-widget aria-label="Mapa interactivo de alcance internacional de Grupo GMS">
+                    <header class="farm-global-card__header">
+                      <div>
+                        <span class="farm-badge farm-badge--gold">Alcance Internacional · B2B, Foodservice &amp; Retail</span>
+                        <h4>Del Golfo de Fonseca a las mesas del mundo</h4>
+                      </div>
+                      <div class="farm-global-card__filters" role="group" aria-label="Filtrar regiones de exportación">
+                        <button type="button" class="farm-region-btn is-active" data-region-btn="all" aria-pressed="true">Global</button>
+                        <button type="button" class="farm-region-btn" data-region-btn="americas" aria-pressed="false">América</button>
+                        <button type="button" class="farm-region-btn" data-region-btn="europe" aria-pressed="false">Europa</button>
+                        <button type="button" class="farm-region-btn" data-region-btn="asia" aria-pressed="false">Asia</button>
+                      </div>
+                    </header>
+
+                    <div class="farm-map-wrap">
+                      <svg class="farm-world-map" viewBox="0 0 640 270" role="img" aria-label="Mapa de rutas comerciales desde Honduras hacia América, Europa y Asia">
+                        <defs>
+                          <radialGradient id="originGlow" cx="50%" cy="50%" r="50%">
+                            <stop offset="0%" stop-color="#C9A24B" stop-opacity="0.95"></stop>
+                            <stop offset="100%" stop-color="#C9A24B" stop-opacity="0"></stop>
+                          </radialGradient>
+                        </defs>
+                        <!-- Retícula oceánica sutil -->
+                        <g class="farm-map-grid">
+                          <line x1="0" y1="68" x2="640" y2="68"></line>
+                          <line x1="0" y1="135" x2="640" y2="135"></line>
+                          <line x1="0" y1="202" x2="640" y2="202"></line>
+                          <line x1="160" y1="0" x2="160" y2="270"></line>
+                          <line x1="320" y1="0" x2="320" y2="270"></line>
+                          <line x1="480" y1="0" x2="480" y2="270"></line>
+                        </g>
+                        <!-- Siluetas continentales estilizadas -->
+                        <g class="farm-map-continents">
+                          <!-- Norte y Centroamérica -->
+                          <path d="M52,38 L138,32 L182,58 L168,98 L146,120 L156,138 L142,146 L118,125 L92,98 L58,72 Z"></path>
+                          <!-- Sudamérica -->
+                          <path d="M162,150 L206,158 L226,192 L202,248 L178,254 L166,212 L154,176 Z"></path>
+                          <!-- Europa -->
+                          <path d="M286,44 L356,34 L382,56 L368,94 L334,104 L294,96 L280,74 Z"></path>
+                          <!-- África -->
+                          <path d="M288,112 L352,110 L382,148 L362,226 L326,232 L306,184 L282,146 Z"></path>
+                          <!-- Asia y Oceanía -->
+                          <path d="M386,42 L538,36 L584,78 L564,138 L516,158 L468,144 L424,132 L388,96 Z"></path>
+                          <path d="M522,188 L584,186 L596,226 L546,236 L516,214 Z"></path>
+                        </g>
+
+                        <!-- Rutas de exportación desde Golfo de Fonseca (148, 136) -->
+                        <g class="farm-map-routes">
+                          <!-- América del Norte -->
+                          <path class="farm-route is-active" data-map-region="americas" d="M148,136 Q116,102 134,76"></path>
+                          <!-- América del Sur / Caribe -->
+                          <path class="farm-route is-active" data-map-region="americas" d="M148,136 Q182,152 192,186"></path>
+                          <!-- Europa -->
+                          <path class="farm-route is-active" data-map-region="europe" d="M148,136 Q230,52 324,74"></path>
+                          <!-- Asia -->
+                          <path class="farm-route is-active" data-map-region="asia" d="M148,136 Q336,18 526,96"></path>
+                        </g>
+
+                        <!-- Nodos destino -->
+                        <g class="farm-map-nodes">
+                          <g class="farm-node is-active" data-map-region="americas">
+                            <circle cx="134" cy="76" r="5"></circle>
+                            <text x="124" y="68" text-anchor="end">Norteamérica</text>
+                          </g>
+                          <g class="farm-node is-active" data-map-region="americas">
+                            <circle cx="192" cy="186" r="4.5"></circle>
+                            <text x="202" y="190" text-anchor="start">Latinoamérica</text>
+                          </g>
+                          <g class="farm-node is-active" data-map-region="europe">
+                            <circle cx="324" cy="74" r="5"></circle>
+                            <text x="324" y="62" text-anchor="middle">Europa</text>
+                          </g>
+                          <g class="farm-node is-active" data-map-region="asia">
+                            <circle cx="526" cy="96" r="5"></circle>
+                            <text x="526" y="84" text-anchor="middle">Asia</text>
+                          </g>
+
+                          <!-- Nodo Origen: Golfo de Fonseca -->
+                          <circle cx="148" cy="136" r="18" fill="url(#originGlow)"></circle>
+                          <circle cx="148" cy="136" r="6" class="farm-node__origin"></circle>
+                          <text x="144" y="156" text-anchor="end" class="farm-node__origin-label">Golfo de Fonseca · GMS</text>
+                        </g>
+                      </svg>
+                    </div>
+
+                    <p class="farm-global-card__status" data-region-description>
+                      <strong>+45 clientes internacionales:</strong> cadena integrada verticalmente con exportación directa a foodservice, distribuidores B2B y retail premium en América, Europa y Asia.
+                    </p>
+
+                    <div class="farm-group-strip" aria-label="Empresas integradas del Grupo GMS">
+                      <div class="farm-group-pill">
+                        <img src="img/gms.png" alt="Granjas Marinas del Sur" width="72" height="48" loading="lazy" decoding="async">
+                        <span><strong>GMS</strong><small>Cultivo</small></span>
+                      </div>
+                      <div class="farm-group-pill">
+                        <img src="img/macsa.png" alt="MACSA Group" width="72" height="48" loading="lazy" decoding="async">
+                        <span><strong>MACSA</strong><small>Planta IQF</small></span>
+                      </div>
+                      <div class="farm-group-pill">
+                        <img src="img/coexmar.png" alt="COEXMAR" width="72" height="48" loading="lazy" decoding="async">
+                        <span><strong>COEXMAR</strong><small>Exportación</small></span>
+                      </div>
+                    </div>
+                  </section>
+                </div>
               </figure>
             </div>
           </aside>
+
           <aside class="farm-journey__rail" aria-label="Progreso del recorrido">
             <div class="farm-journey__step" aria-live="polite" aria-atomic="true">
               <p class="eyebrow eyebrow--light">Etapa en curso</p>
               <p class="farm-journey__step-index"><span data-farm-index>01</span><span>/ 10</span></p>
-              <p class="farm-journey__step-label" data-farm-label>Vuelo hacia la finca GMS</p>
+              <p class="farm-journey__step-label" data-farm-label>01 · El Origen</p>
             </div>
-            <div class="farm-journey__progress" role="progressbar" aria-orientation="vertical" aria-label="Avance del recorrido Del origen al mundo" aria-valuemin="1" aria-valuemax="10" aria-valuenow="1">
+            <div class="farm-journey__progress" role="progressbar" aria-orientation="vertical" aria-label="Avance del recorrido De la Granja al Tenedor" aria-valuemin="1" aria-valuemax="10" aria-valuenow="1">
               <span data-farm-progress></span>
             </div>
           </aside>
-          <ol class="farm-journey__chapters" aria-label="Etapas del recorrido Del origen al mundo">
-            <li class="is-active" data-farm-chapter="approach" data-farm-label="Vuelo hacia la finca GMS" aria-current="step">
+
+          <ol class="farm-journey__chapters" aria-label="Etapas del recorrido De la Granja al Tenedor">
+            <!-- Etapa 01 -->
+            <li id="etapa-01" class="is-active" data-farm-chapter="approach" data-farm-label="01 · El Origen" aria-current="step">
               <article class="farm-journey__chapter" data-reveal>
                 <p class="farm-journey__number">01 <span>/ 10</span></p>
-                <p class="eyebrow eyebrow--light">Vuelo de aproximación · Google Earth</p>
-                <h3>La historia empieza desde el espacio.</h3>
-                <p>El recorrido desciende desde el globo hasta la finca GMS y sitúa el origen de esta historia en el Golfo de Fonseca.</p>
+                <span class="farm-journey__phase">1. Origen y Diferenciación</span>
+                <p class="eyebrow eyebrow--light">01 · El Origen</p>
+                <h3>Todo comienza donde el océano abraza el manglar.</h3>
+                <p>Desde el espacio, el Golfo de Fonseca revela un ecosistema único en el Pacífico centroamericano. Aquí nace nuestra historia: en aguas ricas en nutrientes donde la acuicultura convive en equilibrio con la naturaleza.</p>
+                <ul class="farm-journey__details" aria-label="Detalles de la etapa">
+                  <li>Vista satelital / vuelo de aproximación Google Earth.</li>
+                  <li>Ubicación estratégica en el sur de Honduras.</li>
+                </ul>
+                <a class="farm-journey__link" href="#etapa-02">Explorar el recorrido <span aria-hidden="true">↓</span></a>
               </article>
             </li>
-            <li data-farm-chapter="origin" data-farm-label="Producción en el Golfo">
+
+            <!-- Etapa 02 -->
+            <li id="etapa-02" data-farm-chapter="origin" data-farm-label="02 · La Granja">
               <article class="farm-journey__chapter" data-reveal>
                 <p class="farm-journey__number">02 <span>/ 10</span></p>
-                <p class="eyebrow eyebrow--light">Origen · GMS</p>
-                <h3>Todo empieza en el agua.</h3>
-                <p>La toma aérea revela las lagunas, los canales y los equipos que forman parte de la operación acuícola en el Golfo de Fonseca.</p>
+                <span class="farm-journey__phase">1. Origen y Diferenciación</span>
+                <p class="eyebrow eyebrow--light">02 · La Granja</p>
+                <h3>Cultivamos en armonía con el ritmo natural del agua.</h3>
+                <p>Nuestras lagunas en GMS operan como una extensión viva del estero. Con manejo responsable del agua y trazabilidad total, creamos el entorno ideal para que cada camarón crezca sano y sin estrés.</p>
+                <ul class="farm-journey__details" aria-label="Detalles de la etapa">
+                  <li>Trazabilidad integral desde la siembra.</li>
+                  <li>Manejo de baja densidad y bienestar animal.</li>
+                </ul>
                 <a class="farm-journey__link" href="#proposito">Conoce nuestro propósito <span aria-hidden="true">↗</span></a>
               </article>
             </li>
-            <li data-farm-chapter="harvest" data-farm-label="Cosecha en la finca">
-              <article class="farm-journey__chapter" data-reveal>
+
+            <!-- Etapa 03 (Adelantada de posición 09 a 03 · Clímax) -->
+            <li id="etapa-03" data-farm-chapter="science" data-farm-label="03 · Camarones únicos en el mundo">
+              <article class="farm-journey__chapter farm-journey__chapter--climax" data-reveal>
                 <p class="farm-journey__number">03 <span>/ 10</span></p>
-                <p class="eyebrow eyebrow--light">Cosecha · Equipo GMS</p>
-                <h3>El trabajo que conecta agua y alimento.</h3>
-                <p>La cosecha reúne experiencia y coordinación para trasladar el camarón desde las lagunas hacia su siguiente etapa.</p>
+                <span class="farm-journey__phase farm-journey__phase--climax">1. Origen y Diferenciación · Clímax</span>
+                <p class="eyebrow eyebrow--light">03 · Camarones únicos en el mundo</p>
+                <h3>La ciencia confirma lo que el paladar descubre: un dulzor natural irrepetible.</h3>
+                <p>No todos los camarones son iguales. Estudios científicos internacionales demuestran que las aguas del Golfo de Fonseca y nuestro manejo acuícola desarrollan marcadores naturales de dulzor (glicina y alanina) y una textura firme que hacen al camarón de GMS único en el mundo.</p>
+                <ul class="farm-journey__details" aria-label="Detalles de la etapa">
+                  <li>Evidencia sensorial y bioquímica (estudio internacional).</li>
+                  <li>Perfil superior de aminoácidos libres (dulzor natural) y firmeza.</li>
+                </ul>
+                <a class="farm-journey__link" href="#ciencia" data-focus-sensory>Explorar la ciencia del sabor <span aria-hidden="true">↗</span></a>
               </article>
             </li>
-            <li data-farm-chapter="habitat" data-farm-label="Flora y fauna del santuario" data-farm-sequence>
+
+            <!-- Etapa 04 -->
+            <li id="etapa-04" data-farm-chapter="habitat" data-farm-label="04 · Santuario de Vida" data-farm-sequence>
               <div class="farm-journey__visual-steps">
                 <article class="farm-journey__chapter farm-journey__visual-step is-active" data-farm-visual-step="habitat-crab-close" aria-current="step">
                   <p class="farm-journey__number">04 <span>/ 10</span></p>
-                  <p class="eyebrow eyebrow--light">Santuario · Flora y fauna</p>
-                  <h3>Un refugio entre agua y vida.</h3>
-                  <p>El recorrido se acerca a las especies que habitan el santuario, desde los cangrejos del estero hasta las aves del humedal.</p>
+                  <span class="farm-journey__phase">2. Ecosistema y Sostenibilidad</span>
+                  <p class="eyebrow eyebrow--light">04 · Santuario de Vida</p>
+                  <h3>Un producto limpio solo nace en un ecosistema vivo.</h3>
+                  <p>La pureza de nuestros camarones tiene testigos silvestres. Garzas, cigüeñas, iguanas y cangrejos habitan libremente nuestros bordes, confirmando que aquí la regla es absoluta: cero tala, cero caza y cero quema.</p>
                   <a class="farm-journey__link" href="#santuario">Conocer el santuario <span aria-hidden="true">↗</span></a>
                 </article>
+
                 <article class="farm-journey__chapter farm-journey__visual-step" data-farm-visual-step="habitat-birds">
-                  <p class="eyebrow eyebrow--light">Aves · Vida silvestre</p>
-                  <h3>Cada visita cuenta.</h3>
-                  <p>La diversidad de aves muestra la importancia de conservar estos espacios naturales.</p>
+                  <p class="eyebrow eyebrow--light">Aves · Ubicación privilegiada</p>
+                  <h3>Somos el 4.º corredor mundial de biodiversidad de las Américas.</h3>
+                  <div class="farm-journey__substats" aria-label="Indicadores de biodiversidad de aves">
+                    <div>
+                      <strong>195,000</strong>
+                      <span>Aves migratorias</span>
+                    </div>
+                    <div>
+                      <strong>50</strong>
+                      <span>Especies en total protección</span>
+                    </div>
+                  </div>
                 </article>
+
                 <article class="farm-journey__chapter farm-journey__visual-step" data-farm-visual-step="habitat-protection">
                   <p class="eyebrow eyebrow--light">Compromiso · Protección de fauna</p>
-                  <h3>Proteger también es decidir.</h3>
-                  <p>El rótulo y la garza al fondo hacen visible un compromiso: no talar, cazar ni quemar.</p>
+                  <h3>Cero tala, cero caza y cero quema.</h3>
+                  <p>Cada rótulo en nuestros bordes respalda con acciones visibles la convivencia armónica entre producción acuícola y vida silvestre.</p>
                 </article>
               </div>
             </li>
-            <li data-farm-chapter="estuary" data-farm-label="Corredor y estero" data-farm-sequence>
+
+            <!-- Etapa 05 -->
+            <li id="etapa-05" data-farm-chapter="estuary" data-farm-label="05 · El Corredor Azul" data-farm-sequence>
               <div class="farm-journey__visual-steps">
                 <article class="farm-journey__chapter farm-journey__visual-step is-active" data-farm-visual-step="estuary-corridor" aria-current="step">
                   <p class="farm-journey__number">05 <span>/ 10</span></p>
-                  <p class="eyebrow eyebrow--light">Territorio · Corredor y estero</p>
-                  <h3>El estero conecta el paisaje.</h3>
-                  <p>El corredor de manglares enlaza agua, bosque y comunidades en el Golfo de Fonseca.</p>
+                  <span class="farm-journey__phase">2. Ecosistema y Sostenibilidad</span>
+                  <p class="eyebrow eyebrow--light">05 · El Corredor Azul</p>
+                  <h3>El estero es el corazón que nutre y protege nuestras lagunas.</h3>
+                  <p>Los canales de marea y corredores de manglar actúan como filtros naturales que oxigenan y purifican el agua de cultivo, conectando el bosque costero con cada etapa de nuestra producción.</p>
+                  <ul class="farm-journey__details" aria-label="Detalles de la etapa">
+                    <li>Biofiltración natural mediante bosques de manglar.</li>
+                    <li>Intercambio mareal limpio en el Golfo de Fonseca.</li>
+                  </ul>
                   <a class="farm-journey__link" href="#corredor">Explorar el corredor <span aria-hidden="true">↗</span></a>
                 </article>
-                </div>
+              </div>
             </li>
-            <li data-farm-chapter="mangroves" data-farm-label="Manglares y siembra" data-farm-sequence>
+
+            <!-- Etapa 06 -->
+            <li id="etapa-06" data-farm-chapter="mangroves" data-farm-label="06 · Regeneración · Proyecto Mangle" data-farm-sequence>
               <div class="farm-journey__visual-steps">
                 <article class="farm-journey__chapter farm-journey__visual-step is-active" data-farm-visual-step="mangroves-care" aria-current="step">
                   <p class="farm-journey__number">06 <span>/ 10</span></p>
-                  <p class="eyebrow eyebrow--light">Conservación · Proyecto Mangle</p>
-                  <h3>Cuidar el manglar también es actuar.</h3>
-                  <p>Un rótulo entre las raíces señala el compromiso de proteger este ecosistema.</p>
+                  <span class="farm-journey__phase">2. Ecosistema y Sostenibilidad</span>
+                  <p class="eyebrow eyebrow--light">06 · Regeneración · Proyecto Mangle</p>
+                  <h3>Devolvemos al mar más de lo que tomamos.</h3>
+                  <p>El verdadero lujo gastronómico exige regeneración. A través del Proyecto Mangle, nuestro equipo siembra y restaura miles de plántulas, capturando carbono azul y blindando las costas para las próximas generaciones.</p>
+                  <ul class="farm-journey__details" aria-label="Detalles de la etapa">
+                    <li>Captura de carbono azul y restauración de bordes costeros.</li>
+                  </ul>
                   <a class="farm-journey__link" href="#corredor">Ver las jornadas de siembra <span aria-hidden="true">↗</span></a>
                 </article>
+
                 <article class="farm-journey__chapter farm-journey__visual-step" data-farm-visual-step="mangroves-planting-02">
                   <p class="eyebrow eyebrow--light">Proyecto Mangle · Siembra</p>
-                  <h3>Una planta a la vez.</h3>
-                  <p>Las manos trabajan entre las raíces para sembrar y cuidar nuevos mangles.</p>
+                  <h3>Manos trabajando entre las raíces.</h3>
+                  <p>Jornadas permanentes impulsadas por GMS, MACSA y COEXMAR para restaurar el bosque de mangle y proteger la biodiversidad del Golfo.</p>
                 </article>
-                </div>
+              </div>
             </li>
-            <li data-farm-chapter="community" data-farm-label="Comunidad y FUNDESUR" data-farm-sequence>
+
+            <!-- Etapa 07 -->
+            <li id="etapa-07" data-farm-chapter="community" data-farm-label="07 · Gente del Golfo" data-farm-sequence>
               <div class="farm-journey__visual-steps">
                 <article class="farm-journey__chapter farm-journey__visual-step is-active" data-farm-visual-step="community-lancheros-01" aria-current="step">
                   <p class="farm-journey__number">07 <span>/ 10</span></p>
-                  <p class="eyebrow eyebrow--light">Comunidad · Golfo de Fonseca</p>
-                  <h3>El territorio se construye en comunidad.</h3>
-                  <p>Los lancheros forman parte de la vida diaria del Golfo. La relación del grupo con FUNDESUR conecta esta actividad con iniciativas de desarrollo comunitario en el sur de Honduras.</p>
+                  <span class="farm-journey__phase">2. Ecosistema y Sostenibilidad</span>
+                  <p class="eyebrow eyebrow--light">07 · Gente del Golfo</p>
+                  <h3>Detrás de cada camarón hay manos, familias y futuro compartido.</h3>
+                  <p>Nuestra historia se escribe junto a los pescadores, lancheros y comunidades del sur de Honduras. A través de FUNDESUR, transformamos la actividad acuícola en educación, salud y desarrollo local durable.</p>
+                  <ul class="farm-journey__details" aria-label="Detalles de la etapa">
+                    <li>Alianza con FUNDESUR para impacto social medible.</li>
+                  </ul>
                   <a class="farm-journey__link" href="https://www.fundesur.org/" target="_blank" rel="noopener noreferrer">Conocer FUNDESUR <span aria-hidden="true">↗</span></a>
                 </article>
+
                 <article class="farm-journey__chapter farm-journey__visual-step" data-farm-visual-step="community-lancheros-02">
                   <p class="eyebrow eyebrow--light">Comunidad · Vida del estero</p>
-                  <h3>El agua también nos conecta.</h3>
-                  <p>Las rutas cotidianas de la comunidad forman parte de la historia compartida del Golfo.</p>
+                  <h3>Rutas cotidianas de lancheros.</h3>
+                  <p>Las embarcaciones artesanales y nuestra operación comparten el estero como espacio de trabajo, sustento y progreso común.</p>
                 </article>
-                </div>
+              </div>
             </li>
-            <li data-farm-chapter="processing" data-farm-label="Transformación en MACSA">
+
+            <!-- Etapa 08 (Reubicada de posición 03 a 08) -->
+            <li id="etapa-08" data-farm-chapter="harvest" data-farm-label="08 · La Cosecha">
               <article class="farm-journey__chapter" data-reveal>
                 <p class="farm-journey__number">08 <span>/ 10</span></p>
-                <p class="eyebrow eyebrow--light">Transformación · MACSA</p>
-                <h3>El producto avanza con cuidado.</h3>
-                <p>En MACSA, las líneas de procesamiento permiten preparar y clasificar el camarón para distintos mercados.</p>
+                <span class="farm-journey__phase">3. Transformación y la Mesa</span>
+                <p class="eyebrow eyebrow--light">08 · La Cosecha</p>
+                <h3>Del agua al hielo en minutos para sellar la frescura.</h3>
+                <p>Cuando el camarón alcanza su punto óptimo, la precisión lo es todo. Nuestro equipo coordina cosechas rápidas y cuidadosas que preservan intacta su frescura, color y perfil de sabor original.</p>
+                <ul class="farm-journey__details" aria-label="Detalles de la etapa">
+                  <li>Choque térmico inmediato para preservar textura y dulzor.</li>
+                  <li>Coordinación logística entre finca y planta.</li>
+                </ul>
+                <a class="farm-journey__link" href="#etapa-09">Ver proceso de cosecha <span aria-hidden="true">↗</span></a>
+              </article>
+            </li>
+
+            <!-- Etapa 09 (Reubicada de posición 08 a 09) -->
+            <li id="etapa-09" data-farm-chapter="processing" data-farm-label="09 · Transformación · MACSA">
+              <article class="farm-journey__chapter" data-reveal>
+                <p class="farm-journey__number">09 <span>/ 10</span></p>
+                <span class="farm-journey__phase">3. Transformación y la Mesa</span>
+                <p class="eyebrow eyebrow--light">09 · Transformación · MACSA</p>
+                <h3>Tecnología de clase mundial para proteger la perfección del origen.</h3>
+                <p>En MACSA, cada camarón es clasificado, procesado y congelado bajo los más estrictos estándares internacionales de inocuidad. Conservamos la esencia de la granja para entregarlo listo para las cocinas más exigentes.</p>
+                <ul class="farm-journey__details" aria-label="Detalles de la etapa">
+                  <li>Clasificación óptica, valor agregado y congelación rápida (IQF).</li>
+                  <li>Certificaciones internacionales de calidad e inocuidad.</li>
+                </ul>
                 <a class="farm-journey__link" href="#macsa">Entrar a MACSA <span aria-hidden="true">↗</span></a>
               </article>
             </li>
-            <li data-farm-chapter="science" data-farm-label="Ciencia del producto">
-              <article class="farm-journey__chapter" data-reveal>
-                <p class="farm-journey__number">09 <span>/ 10</span></p>
-                <p class="eyebrow eyebrow--light">Ciencia · Producto</p>
-                <h3>El origen también se puede estudiar.</h3>
-                <p>La investigación y los datos ayudan a explicar el perfil del camarón y a comunicar sus características con contexto.</p>
-                <a class="farm-journey__link" href="#ciencia">Explorar la ciencia del sabor <span aria-hidden="true">↗</span></a>
-              </article>
-            </li>
-            <li data-farm-chapter="market" data-farm-label="Del sur de Honduras al mundo">
+
+            <!-- Etapa 10 -->
+            <li id="etapa-10" data-farm-chapter="market" data-farm-label="10 · Del Sur de Honduras a tu Tenedor">
               <article class="farm-journey__chapter" data-reveal>
                 <p class="farm-journey__number">10 <span>/ 10</span></p>
-                <p class="eyebrow eyebrow--light">Mercados · Grupo GMS</p>
-                <h3>Del sur de Honduras al mundo.</h3>
-                <p>Las empresas del grupo conectan la producción con la comercialización y distribución de productos del mar.</p>
+                <span class="farm-journey__phase">3. Transformación y la Mesa</span>
+                <p class="eyebrow eyebrow--light">10 · Del Sur de Honduras a tu Tenedor</p>
+                <h3>Un ingrediente extraordinario listo para conquistar las mesas del mundo.</h3>
+                <p>Desde las aguas protegidas del Golfo de Fonseca hasta los restaurantes y hogares más exigentes de América, Europa y Asia. Grupo GMS conecta origen, ciencia y sostenibilidad en cada bocado.</p>
+                <ul class="farm-journey__details" aria-label="Detalles de la etapa">
+                  <li>Distribución global B2B, foodservice y retail premium.</li>
+                  <li>Portafolio integrado del Grupo GMS.</li>
+                </ul>
                 <a class="farm-journey__link" href="#contacto">Hablemos de colaboración <span aria-hidden="true">↗</span></a>
               </article>
             </li>
