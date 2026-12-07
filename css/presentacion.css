@@ -35,12 +35,51 @@ body {
   pointer-events: none;
 }
 
-/* En etapas interactivas (03 y 10), despejar el velo oscuro sobre la mitad derecha para que brillen foto y tarjeta */
+/* En etapas 03 (interactiva) y 10 (galería de producto), despejar el velo oscuro sobre la mitad derecha para que cada fotografía luzca nítida */
 .farm-journey[data-farm-step="science"] .farm-journey__frame::before,
 .farm-journey[data-farm-step="market"] .farm-journey__frame::before {
   background:
-    linear-gradient(90deg, rgba(6, 24, 39, 0.92) 0%, rgba(6, 24, 39, 0.76) 34%, rgba(6, 24, 39, 0.14) 54%, rgba(6, 24, 39, 0.28) 100%),
-    linear-gradient(0deg, rgba(6, 24, 39, 0.55) 0%, transparent 42%);
+    linear-gradient(90deg, rgba(6, 24, 39, 0.92) 0%, rgba(6, 24, 39, 0.72) 33%, rgba(6, 24, 39, 0.06) 50%, rgba(6, 24, 39, 0) 100%),
+    linear-gradient(0deg, rgba(6, 24, 39, 0.38) 0%, transparent 32%);
+}
+
+.farm-journey[data-farm-step="market"] .farm-journey__frame::after {
+  background: none;
+  box-shadow: none;
+}
+
+/* Etapa 10: Fotografía de fondo gourmet + vitrina nítida para las 4 presentaciones */
+.farm-journey__scene--market .farm-journey__sequence > img.farm-market-hero {
+  object-fit: cover;
+  object-position: 62% center;
+}
+
+.farm-journey__scene--market .farm-journey__sequence > img.farm-market-product {
+  inset: 20px;
+  width: calc(100% - 40px);
+  height: calc(100% - 40px);
+  object-fit: contain;
+  filter: drop-shadow(0 24px 52px rgba(2, 10, 18, 0.62));
+}
+
+@media (min-width: 901px) {
+  .farm-journey__scene--market .farm-journey__sequence > img.farm-market-product {
+    --container-edge: calc(max(0px, (100vw - var(--container)) / 2) + var(--gutter));
+    top: clamp(24px, 3.8vh, 40px);
+    bottom: clamp(24px, 3.8vh, 40px);
+    left: calc(var(--container-edge) + min(372px, 30vw) + 56px);
+    right: auto;
+    width: calc(100% - (var(--container-edge) * 2) - min(372px, 30vw) - 148px - 80px);
+    height: calc(100% - (clamp(24px, 3.8vh, 40px) * 2));
+  }
+}
+
+@media (max-width: 700px) {
+  .farm-journey__scene--market .farm-journey__sequence > img.farm-market-product {
+    inset: 10px;
+    width: calc(100% - 20px);
+    height: calc(100% - 20px);
+  }
 }
 
 /* Ajuste tipográfico para los nuevos titulares narrativos del guion */

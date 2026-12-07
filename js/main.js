@@ -145,43 +145,6 @@ function initSensoryWidget() {
   }
 }
 
-function initGlobalMapWidget() {
-  const widget = document.querySelector("[data-global-widget]");
-  if (!widget) return;
-
-  const buttons = [...widget.querySelectorAll("[data-region-btn]")];
-  const routes = [...widget.querySelectorAll(".farm-route[data-map-region]")];
-  const nodes = [...widget.querySelectorAll(".farm-node[data-map-region]")];
-  const description = widget.querySelector("[data-region-description]");
-
-  const regionCopy = {
-    all: "<strong>+45 clientes internacionales:</strong> cadena integrada verticalmente con exportación directa a foodservice, distribuidores B2B y retail premium en América, Europa y Asia.",
-    americas: "<strong>América (Norte y Latinoamérica):</strong> suministro ágil para cadenas gastronómicas, supermercados premium y distribuidores de productos del mar con frescura de origen.",
-    europe: "<strong>Europa:</strong> exportación certificada bajo estrictos estándares internacionales de inocuidad, trazabilidad integral y sostenibilidad estuarina.",
-    asia: "<strong>Asia:</strong> camarón entero (HOSO) y colas selectas valoradas por su coloración natural, firmeza muscular y perfil superior de dulzor y umami."
-  };
-
-  buttons.forEach((button) => {
-    button.addEventListener("click", () => {
-      const region = button.dataset.regionBtn;
-      buttons.forEach((item) => {
-        const active = item === button;
-        item.classList.toggle("is-active", active);
-        item.setAttribute("aria-pressed", String(active));
-      });
-      routes.forEach((route) => {
-        route.classList.toggle("is-active", region === "all" || route.dataset.mapRegion === region);
-      });
-      nodes.forEach((node) => {
-        node.classList.toggle("is-active", region === "all" || node.dataset.mapRegion === region);
-      });
-      if (description && regionCopy[region]) {
-        description.innerHTML = regionCopy[region];
-      }
-    });
-  });
-}
-
 function initFarmJourney() {
   const journey = document.querySelector("[data-farm-journey]");
   if (!journey) return;
@@ -384,4 +347,3 @@ function initFarmJourney() {
 
 initFarmJourney();
 initSensoryWidget();
-initGlobalMapWidget();

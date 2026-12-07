@@ -218,114 +218,14 @@
                 </video>
               </figure>
 
-              <!-- 10 · Del Sur de Honduras a tu Tenedor -->
-              <figure class="farm-journey__scene farm-journey__scene--interactive" data-farm-scene="market" aria-hidden="true">
-                <img class="farm-journey__macro-bg" src="img/gourmet-shrimp-dish.jpg" alt="Emplatado gastronómico gourmet de camarón Grupo GMS" width="1600" height="1067" loading="lazy" decoding="async">
-                <div class="farm-overlay-stage">
-                  <section class="farm-global-card" data-global-widget aria-label="Mapa interactivo de alcance internacional de Grupo GMS">
-                    <header class="farm-global-card__header">
-                      <div>
-                        <span class="farm-badge farm-badge--gold">Alcance Internacional · B2B, Foodservice &amp; Retail</span>
-                        <h4>Del Golfo de Fonseca a las mesas del mundo</h4>
-                      </div>
-                      <div class="farm-global-card__filters" role="group" aria-label="Filtrar regiones de exportación">
-                        <button type="button" class="farm-region-btn is-active" data-region-btn="all" aria-pressed="true">Global</button>
-                        <button type="button" class="farm-region-btn" data-region-btn="americas" aria-pressed="false">América</button>
-                        <button type="button" class="farm-region-btn" data-region-btn="europe" aria-pressed="false">Europa</button>
-                        <button type="button" class="farm-region-btn" data-region-btn="asia" aria-pressed="false">Asia</button>
-                      </div>
-                    </header>
-
-                    <div class="farm-map-wrap">
-                      <svg class="farm-world-map" viewBox="0 0 640 270" role="img" aria-label="Mapa de rutas comerciales desde Honduras hacia América, Europa y Asia">
-                        <defs>
-                          <radialGradient id="originGlow" cx="50%" cy="50%" r="50%">
-                            <stop offset="0%" stop-color="#C9A24B" stop-opacity="0.95"></stop>
-                            <stop offset="100%" stop-color="#C9A24B" stop-opacity="0"></stop>
-                          </radialGradient>
-                        </defs>
-                        <!-- Retícula oceánica sutil -->
-                        <g class="farm-map-grid">
-                          <line x1="0" y1="68" x2="640" y2="68"></line>
-                          <line x1="0" y1="135" x2="640" y2="135"></line>
-                          <line x1="0" y1="202" x2="640" y2="202"></line>
-                          <line x1="160" y1="0" x2="160" y2="270"></line>
-                          <line x1="320" y1="0" x2="320" y2="270"></line>
-                          <line x1="480" y1="0" x2="480" y2="270"></line>
-                        </g>
-                        <!-- Siluetas continentales estilizadas -->
-                        <g class="farm-map-continents">
-                          <!-- Norte y Centroamérica -->
-                          <path d="M52,38 L138,32 L182,58 L168,98 L146,120 L156,138 L142,146 L118,125 L92,98 L58,72 Z"></path>
-                          <!-- Sudamérica -->
-                          <path d="M162,150 L206,158 L226,192 L202,248 L178,254 L166,212 L154,176 Z"></path>
-                          <!-- Europa -->
-                          <path d="M286,44 L356,34 L382,56 L368,94 L334,104 L294,96 L280,74 Z"></path>
-                          <!-- África -->
-                          <path d="M288,112 L352,110 L382,148 L362,226 L326,232 L306,184 L282,146 Z"></path>
-                          <!-- Asia y Oceanía -->
-                          <path d="M386,42 L538,36 L584,78 L564,138 L516,158 L468,144 L424,132 L388,96 Z"></path>
-                          <path d="M522,188 L584,186 L596,226 L546,236 L516,214 Z"></path>
-                        </g>
-
-                        <!-- Rutas de exportación desde Golfo de Fonseca (148, 136) -->
-                        <g class="farm-map-routes">
-                          <!-- América del Norte -->
-                          <path class="farm-route is-active" data-map-region="americas" d="M148,136 Q116,102 134,76"></path>
-                          <!-- América del Sur / Caribe -->
-                          <path class="farm-route is-active" data-map-region="americas" d="M148,136 Q182,152 192,186"></path>
-                          <!-- Europa -->
-                          <path class="farm-route is-active" data-map-region="europe" d="M148,136 Q230,52 324,74"></path>
-                          <!-- Asia -->
-                          <path class="farm-route is-active" data-map-region="asia" d="M148,136 Q336,18 526,96"></path>
-                        </g>
-
-                        <!-- Nodos destino -->
-                        <g class="farm-map-nodes">
-                          <g class="farm-node is-active" data-map-region="americas">
-                            <circle cx="134" cy="76" r="5"></circle>
-                            <text x="124" y="68" text-anchor="end">Norteamérica</text>
-                          </g>
-                          <g class="farm-node is-active" data-map-region="americas">
-                            <circle cx="192" cy="186" r="4.5"></circle>
-                            <text x="202" y="190" text-anchor="start">Latinoamérica</text>
-                          </g>
-                          <g class="farm-node is-active" data-map-region="europe">
-                            <circle cx="324" cy="74" r="5"></circle>
-                            <text x="324" y="62" text-anchor="middle">Europa</text>
-                          </g>
-                          <g class="farm-node is-active" data-map-region="asia">
-                            <circle cx="526" cy="96" r="5"></circle>
-                            <text x="526" y="84" text-anchor="middle">Asia</text>
-                          </g>
-
-                          <!-- Nodo Origen: Golfo de Fonseca -->
-                          <circle cx="148" cy="136" r="18" fill="url(#originGlow)"></circle>
-                          <circle cx="148" cy="136" r="6" class="farm-node__origin"></circle>
-                          <text x="144" y="156" text-anchor="end" class="farm-node__origin-label">Golfo de Fonseca · GMS</text>
-                        </g>
-                      </svg>
-                    </div>
-
-                    <p class="farm-global-card__status" data-region-description>
-                      <strong>+45 clientes internacionales:</strong> cadena integrada verticalmente con exportación directa a foodservice, distribuidores B2B y retail premium en América, Europa y Asia.
-                    </p>
-
-                    <div class="farm-group-strip" aria-label="Empresas integradas del Grupo GMS">
-                      <div class="farm-group-pill">
-                        <img src="img/gms.png" alt="Granjas Marinas del Sur" width="72" height="48" loading="lazy" decoding="async">
-                        <span><strong>GMS</strong><small>Cultivo</small></span>
-                      </div>
-                      <div class="farm-group-pill">
-                        <img src="img/macsa.png" alt="MACSA Group" width="72" height="48" loading="lazy" decoding="async">
-                        <span><strong>MACSA</strong><small>Planta IQF</small></span>
-                      </div>
-                      <div class="farm-group-pill">
-                        <img src="img/coexmar.png" alt="COEXMAR" width="72" height="48" loading="lazy" decoding="async">
-                        <span><strong>COEXMAR</strong><small>Exportación</small></span>
-                      </div>
-                    </div>
-                  </section>
+              <!-- 10 · Del Sur de Honduras a tu Tenedor (Emplatado + 4 presentaciones) -->
+              <figure class="farm-journey__scene farm-journey__scene--market" data-farm-scene="market" aria-hidden="true">
+                <div class="farm-journey__sequence">
+                  <img class="is-active farm-market-hero" data-farm-visual-frame="market-gourmet" src="img/gourmet-shrimp-dish.jpg" alt="Emplatado gastronómico gourmet de camarón Grupo GMS" width="1264" height="848" loading="lazy" decoding="async" aria-hidden="false">
+                  <img class="farm-market-product" data-farm-visual-frame="market-hoso" src="img/HOSO.jpeg" alt="Presentación HOSO: camarón entero con cabeza y cáscara sobre hielo" width="1404" height="1600" loading="lazy" decoding="async" aria-hidden="true">
+                  <img class="farm-market-product" data-farm-visual-frame="market-hlso" src="img/camaron descabezado.jpg" alt="Presentación HLSO: colas de camarón descabezado con cáscara" width="1800" height="1200" loading="lazy" decoding="async" aria-hidden="true">
+                  <img class="farm-market-product" data-farm-visual-frame="market-pnd" src="img/pnd2.jpeg" alt="Presentación PND: camarón pelado y desvenado sobre hielo" width="1600" height="1200" loading="lazy" decoding="async" aria-hidden="true">
+                  <img class="farm-market-product" data-farm-visual-frame="market-rings" src="img/shrimp-rings2.jpeg" alt="Presentación Shrimp Rings: anillo de camarones listo para compartir" width="680" height="680" loading="lazy" decoding="async" aria-hidden="true">
                 </div>
               </figure>
             </div>
@@ -522,20 +422,51 @@
               </article>
             </li>
 
-            <!-- Etapa 10 -->
-            <li id="etapa-10" data-farm-chapter="market" data-farm-label="10 · Del Sur de Honduras a tu Tenedor">
-              <article class="farm-journey__chapter" data-reveal>
-                <p class="farm-journey__number">10 <span>/ 10</span></p>
-                <span class="farm-journey__phase">3. Transformación y la Mesa</span>
-                <p class="eyebrow eyebrow--light">10 · Del Sur de Honduras a tu Tenedor</p>
-                <h3>Un ingrediente extraordinario listo para conquistar las mesas del mundo.</h3>
-                <p>Desde las aguas protegidas del Golfo de Fonseca hasta los restaurantes y hogares más exigentes de América, Europa y Asia. Grupo GMS conecta origen, ciencia y sostenibilidad en cada bocado.</p>
-                <ul class="farm-journey__details" aria-label="Detalles de la etapa">
-                  <li>Distribución global B2B, foodservice y retail premium.</li>
-                  <li>Portafolio integrado del Grupo GMS.</li>
-                </ul>
-                <a class="farm-journey__link" href="#contacto">Hablemos de colaboración <span aria-hidden="true">↗</span></a>
-              </article>
+            <!-- Etapa 10 (Emplatado + secuencia de 4 presentaciones) -->
+            <li id="etapa-10" data-farm-chapter="market" data-farm-label="10 · Del Sur de Honduras a tu Tenedor" data-farm-sequence>
+              <div class="farm-journey__visual-steps">
+                <article class="farm-journey__chapter farm-journey__visual-step is-active" data-farm-visual-step="market-gourmet" aria-current="step">
+                  <p class="farm-journey__number">10 <span>/ 10</span></p>
+                  <span class="farm-journey__phase">3. Transformación y la Mesa</span>
+                  <p class="eyebrow eyebrow--light">10 · Del Sur de Honduras a tu Tenedor</p>
+                  <h3>Un ingrediente extraordinario listo para conquistar las mesas del mundo.</h3>
+                  <p>Desde las aguas protegidas del Golfo de Fonseca hasta los restaurantes y hogares más exigentes de América, Europa y Asia. Grupo GMS conecta origen, ciencia y sostenibilidad en cada bocado.</p>
+                  <ul class="farm-journey__details" aria-label="Detalles de la etapa">
+                    <li>Distribución global B2B, foodservice y retail premium.</li>
+                    <li>Portafolio integrado del Grupo GMS en cuatro formatos.</li>
+                  </ul>
+                  <a class="farm-journey__link" href="#presentacion-hoso">Conocer las 4 presentaciones <span aria-hidden="true">↓</span></a>
+                </article>
+
+                <article id="presentacion-hoso" class="farm-journey__chapter farm-journey__visual-step" data-farm-visual-step="market-hoso">
+                  <span class="farm-journey__phase">Presentación 01 / 04 · Formato entero</span>
+                  <p class="eyebrow eyebrow--light">HOSO · Head-On Shell-On</p>
+                  <h3>Entero y completo para una experiencia excepcional.</h3>
+                  <p>Conserva la cabeza y la cáscara intactas para potenciar el sabor, los jugos naturales y la presencia en alta gastronomía.</p>
+                </article>
+
+                <article class="farm-journey__chapter farm-journey__visual-step" data-farm-visual-step="market-hlso">
+                  <span class="farm-journey__phase">Presentación 02 / 04 · Alta gastronomía</span>
+                  <p class="eyebrow eyebrow--light">HLSO · Headless Shell-On</p>
+                  <h3>Colas con cáscara de textura firme.</h3>
+                  <p>Camarón descabezado seleccionado para cocina profesional, protegiendo su frescura, firmeza muscular y dulzor natural en cada preparación.</p>
+                </article>
+
+                <article class="farm-journey__chapter farm-journey__visual-step" data-farm-visual-step="market-pnd">
+                  <span class="farm-journey__phase">Presentación 03 / 04 · Listo para cocinar</span>
+                  <p class="eyebrow eyebrow--light">PND · Peeled and Deveined</p>
+                  <h3>Pelado y desvenado con precisión.</h3>
+                  <p>Preparado para facilitar la cocina sin renunciar a una presentación cuidada, limpia y uniforme en foodservice y hogar.</p>
+                </article>
+
+                <article class="farm-journey__chapter farm-journey__visual-step" data-farm-visual-step="market-rings">
+                  <span class="farm-journey__phase">Presentación 04 / 04 · Listo para compartir</span>
+                  <p class="eyebrow eyebrow--light">Shrimp Rings · Anillos festivos</p>
+                  <h3>Una presentación lista para disfrutar.</h3>
+                  <p>Ideal para retail premium, cócteles, reuniones y ocasiones especiales, con toda la trazabilidad y calidad de origen de Grupo GMS.</p>
+                  <a class="farm-journey__link" href="#contacto">Hablemos de colaboración <span aria-hidden="true">↗</span></a>
+                </article>
+              </div>
             </li>
           </ol>
         </div>
