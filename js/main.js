@@ -192,9 +192,10 @@ function initFarmJourney() {
     }
 
     const sequence = frame.closest(".farm-journey__sequence");
+    const primaryImage = frame instanceof HTMLImageElement ? frame : frame.querySelector("img");
     const backdrop = frame instanceof HTMLVideoElement
       ? frame.poster
-      : frame.currentSrc || frame.src;
+      : primaryImage?.currentSrc || primaryImage?.src;
     if (!sequence || !backdrop) {
       throw new Error("Cada paso visual de Farm to Fork requiere una secuencia y una imagen de fondo.");
     }

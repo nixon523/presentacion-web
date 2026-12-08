@@ -4,7 +4,117 @@ html {
 }
 
 body {
-  background: #0F3D5E;
+  background: #1E587D;
+}
+
+/* Atmósfera general más luminosa manteniendo estrictamente la paleta GMS (--navy, --navy-2, --aqua, --aqua-light, --gold) */
+.farm-journey {
+  background:
+    radial-gradient(ellipse at 15% 10%, rgba(166, 206, 198, 0.36), transparent 44%),
+    radial-gradient(ellipse at 84% 48%, rgba(79, 163, 154, 0.3), transparent 50%),
+    linear-gradient(145deg, rgba(91, 124, 153, 0.34), rgba(15, 61, 94, 0.18) 58%, rgba(79, 163, 154, 0.26));
+  background-color: #215B80;
+}
+
+.farm-journey[data-farm-step="approach"] {
+  background-color: #235E85;
+}
+
+.farm-journey[data-farm-step="origin"] {
+  background-color: #215B80;
+}
+
+.farm-journey[data-farm-step="science"] {
+  background-color: #266A7C;
+}
+
+.farm-journey[data-farm-step="habitat"] {
+  background-color: #296E64;
+}
+
+.farm-journey[data-farm-step="estuary"] {
+  background-color: #24687B;
+}
+
+.farm-journey[data-farm-step="mangroves"] {
+  background-color: #28695E;
+}
+
+.farm-journey[data-farm-step="community"] {
+  background-color: #366B75;
+}
+
+.farm-journey[data-farm-step="harvest"] {
+  background-color: #266861;
+}
+
+.farm-journey[data-farm-step="processing"] {
+  background-color: #235D80;
+}
+
+.farm-journey[data-farm-step="market"] {
+  background-color: #215A7E;
+}
+
+.farm-journey__frame {
+  background: #1D5577;
+}
+
+/* Eliminar viñetas negras y suavizar velos para que videos y fotografías luzcan claros y vivos */
+.farm-journey__frame::before,
+.farm-journey__frame--earth::before {
+  background:
+    linear-gradient(90deg, rgba(15, 61, 94, 0.62) 0%, rgba(15, 61, 94, 0.26) 35%, rgba(15, 61, 94, 0) 56%),
+    linear-gradient(0deg, rgba(15, 61, 94, 0.22) 0%, transparent 38%);
+}
+
+.farm-journey__frame::after {
+  background: none;
+  box-shadow: none;
+}
+
+.farm-journey__sequence::before {
+  filter: blur(22px) brightness(0.82) saturate(1.06);
+}
+
+.farm-journey__scene {
+  filter: saturate(1.02) brightness(1.03);
+}
+
+.farm-journey .lead,
+.farm-journey__chapter > p:not(.eyebrow, .farm-journey__number) {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.farm-journey__chapters > li:not(.is-active) .farm-journey__chapter {
+  opacity: 0.32;
+}
+
+.farm-journey__chapter {
+  text-shadow: 0 2px 18px rgba(15, 61, 94, 0.45);
+}
+
+.farm-journey__step-index span:last-child {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.farm-journey__step-label {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.farm-journey__progress {
+  background: rgba(166, 206, 198, 0.32);
+}
+
+@media (max-width: 700px) {
+  .farm-journey__chapter,
+  .farm-journey__chapters > li.is-active > .farm-journey__chapter {
+    background: rgba(15, 61, 94, 0.88);
+  }
+
+  .farm-journey__visual-step {
+    background: linear-gradient(180deg, transparent, rgba(15, 61, 94, 0.86) 52%, rgba(15, 61, 94, 0.93));
+  }
 }
 
 .farm-journey__stage,
@@ -35,12 +145,12 @@ body {
   pointer-events: none;
 }
 
-/* En etapas 03 (interactiva) y 10 (galería de producto), despejar el velo oscuro sobre la mitad derecha para que cada fotografía luzca nítida */
+/* En etapas 03 (interactiva) y 10 (galería de producto), despejar el velo sobre la mitad derecha para máxima claridad */
 .farm-journey[data-farm-step="science"] .farm-journey__frame::before,
 .farm-journey[data-farm-step="market"] .farm-journey__frame::before {
   background:
-    linear-gradient(90deg, rgba(6, 24, 39, 0.92) 0%, rgba(6, 24, 39, 0.72) 33%, rgba(6, 24, 39, 0.06) 50%, rgba(6, 24, 39, 0) 100%),
-    linear-gradient(0deg, rgba(6, 24, 39, 0.38) 0%, transparent 32%);
+    linear-gradient(90deg, rgba(15, 61, 94, 0.66) 0%, rgba(15, 61, 94, 0.38) 33%, rgba(15, 61, 94, 0) 50%),
+    linear-gradient(0deg, rgba(15, 61, 94, 0.18) 0%, transparent 28%);
 }
 
 .farm-journey[data-farm-step="market"] .farm-journey__frame::after {
@@ -48,37 +158,101 @@ body {
   box-shadow: none;
 }
 
-/* Etapa 10: Fotografía de fondo gourmet + vitrina nítida para las 4 presentaciones */
+/* Etapa 05 y Etapa 09: Recorrido fluido de video por scroll */
+.farm-journey__chapters > li[data-farm-chapter="estuary"] {
+  min-height: min(115svh, 1100px);
+}
+
+/* Etapa 09: Secuencia de video en planta MACSA + vista aérea de proyecto fotovoltaico */
+.farm-journey__chapters > li[data-farm-chapter="processing"][data-farm-sequence] {
+  min-height: 0;
+}
+
+.farm-journey__chapters > li[data-farm-chapter="processing"] [data-farm-visual-step="processing-line"] {
+  min-height: min(112svh, 1060px);
+}
+
+.farm-journey__chapters > li[data-farm-chapter="processing"] [data-farm-visual-step="processing-solar"] {
+  min-height: min(80svh, 800px);
+}
+
+.farm-journey__scene--processing .farm-journey__sequence > video,
+.farm-journey__scene--processing .farm-journey__sequence > img {
+  object-fit: cover;
+  object-position: 60% center;
+}
+
+/* Etapa 10: Fotografía de fondo gourmet + vitrina nítida (individual y dúo crudo + cocido) */
 .farm-journey__scene--market .farm-journey__sequence > img.farm-market-hero {
   object-fit: cover;
   object-position: 62% center;
 }
 
-.farm-journey__scene--market .farm-journey__sequence > img.farm-market-product {
+.farm-journey__scene--market .farm-journey__sequence > img.farm-market-product,
+.farm-journey__scene--market .farm-journey__sequence > .farm-market-duo {
+  position: absolute;
+  z-index: 1;
   inset: 20px;
   width: calc(100% - 40px);
   height: calc(100% - 40px);
+  opacity: 0;
+  transition: opacity 850ms var(--ease);
+}
+
+.farm-journey__scene--market .farm-journey__sequence > img.farm-market-product.is-active,
+.farm-journey__scene--market .farm-journey__sequence > .farm-market-duo.is-active {
+  opacity: 1;
+}
+
+.farm-journey__scene--market .farm-journey__sequence > img.farm-market-product {
   object-fit: contain;
   filter: drop-shadow(0 24px 52px rgba(2, 10, 18, 0.62));
 }
 
+.farm-journey__scene--market .farm-journey__sequence > .farm-market-duo {
+  display: grid;
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  align-items: center;
+  justify-items: center;
+}
+
+.farm-journey__scene--market .farm-journey__sequence > .farm-market-duo > img {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  object-fit: contain;
+  transform: none !important;
+  transition: none;
+  filter: drop-shadow(0 18px 40px rgba(2, 10, 18, 0.6));
+}
+
 @media (min-width: 901px) {
-  .farm-journey__scene--market .farm-journey__sequence > img.farm-market-product {
+  .farm-journey__scene--market .farm-journey__sequence > img.farm-market-product,
+  .farm-journey__scene--market .farm-journey__sequence > .farm-market-duo {
     --container-edge: calc(max(0px, (100vw - var(--container)) / 2) + var(--gutter));
-    top: clamp(24px, 3.8vh, 40px);
-    bottom: clamp(24px, 3.8vh, 40px);
+    top: clamp(22px, 3.4vh, 36px);
+    bottom: clamp(22px, 3.4vh, 36px);
     left: calc(var(--container-edge) + min(372px, 30vw) + 56px);
     right: auto;
     width: calc(100% - (var(--container-edge) * 2) - min(372px, 30vw) - 148px - 80px);
-    height: calc(100% - (clamp(24px, 3.8vh, 40px) * 2));
+    height: calc(100% - (clamp(22px, 3.4vh, 36px) * 2));
   }
 }
 
 @media (max-width: 700px) {
-  .farm-journey__scene--market .farm-journey__sequence > img.farm-market-product {
+  .farm-journey__scene--market .farm-journey__sequence > img.farm-market-product,
+  .farm-journey__scene--market .farm-journey__sequence > .farm-market-duo {
     inset: 10px;
     width: calc(100% - 20px);
     height: calc(100% - 20px);
+  }
+
+  .farm-journey__scene--market .farm-journey__sequence > .farm-market-duo {
+    grid-template-rows: minmax(0, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
   }
 }
 
@@ -104,10 +278,11 @@ body {
   align-items: center;
   margin-bottom: 10px;
   padding: 4px 10px;
-  border: 1px solid rgba(166, 206, 198, 0.28);
+  border: 1px solid rgba(166, 206, 198, 0.42);
   border-radius: 999px;
-  background: rgba(6, 24, 39, 0.44);
-  color: rgba(255, 255, 255, 0.78);
+  background: rgba(15, 61, 94, 0.38);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  color: rgba(255, 255, 255, 0.92);
   font-size: 0.65rem;
   font-weight: 700;
   letter-spacing: 0.09em;
@@ -137,14 +312,15 @@ body {
 .farm-journey__details li {
   position: relative;
   padding: 8px 12px 8px 28px;
-  border: 1px solid rgba(166, 206, 198, 0.2);
+  border: 1px solid rgba(166, 206, 198, 0.34);
   border-left: 2px solid var(--aqua-light);
   border-radius: 0 10px 10px 0;
-  background: rgba(6, 24, 39, 0.48);
-  color: rgba(255, 255, 255, 0.88);
+  background: rgba(15, 61, 94, 0.38);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.95);
   font-size: 0.8rem;
   line-height: 1.4;
-  backdrop-filter: blur(8px);
+  backdrop-filter: blur(10px);
 }
 
 .farm-journey__details li::before {
@@ -176,9 +352,10 @@ body {
   display: grid;
   gap: 4px;
   padding: 12px 14px;
-  border: 1px solid rgba(166, 206, 198, 0.28);
+  border: 1px solid rgba(166, 206, 198, 0.4);
   border-radius: 12px;
-  background: rgba(6, 24, 39, 0.56);
+  background: rgba(15, 61, 94, 0.42);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
   backdrop-filter: blur(10px);
 }
 
@@ -217,10 +394,10 @@ body {
   }
 }
 
-/* Escenas interactivas (Etapa 03: Ciencia / Sensorial, Etapa 10: Mesa Global) */
+/* Escenas interactivas (Etapa 03: Ciencia / Sensorial) */
 .farm-journey__scene--interactive .farm-journey__macro-bg {
   object-position: 68% 36%;
-  filter: brightness(0.84) contrast(1.04);
+  filter: brightness(1.03) contrast(1.02);
 }
 
 .farm-overlay-stage {
@@ -245,17 +422,17 @@ body {
   }
 }
 
-/* Tarjetas interactivas (Glassmorphism oscuro editorial) */
+/* Tarjetas interactivas (Glassmorphism marino luminoso) */
 .farm-sensory-card,
 .farm-global-card {
   width: 100%;
   max-width: 600px;
   box-sizing: border-box;
   padding: clamp(14px, 1.6vw, 20px);
-  border: 1px solid rgba(255, 255, 255, 0.24);
+  border: 1px solid rgba(166, 206, 198, 0.44);
   border-radius: 18px;
-  background: linear-gradient(155deg, rgba(6, 24, 39, 0.88) 0%, rgba(12, 42, 62, 0.84) 100%);
-  box-shadow: 0 24px 64px rgba(3, 12, 20, 0.54);
+  background: linear-gradient(155deg, rgba(15, 61, 94, 0.8) 0%, rgba(36, 98, 122, 0.78) 100%);
+  box-shadow: 0 20px 54px rgba(15, 61, 94, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.18);
   color: var(--white);
   backdrop-filter: blur(16px);
   transition: box-shadow 320ms var(--ease), border-color 320ms var(--ease);
@@ -788,10 +965,11 @@ body {
 .closing-footer {
   position: relative;
   padding-block: clamp(56px, 7vw, 88px);
-  border-top: 1px solid rgba(166, 206, 198, 0.2);
+  border-top: 1px solid rgba(166, 206, 198, 0.34);
   background:
-    radial-gradient(ellipse at 18% 50%, rgba(79, 163, 154, 0.14), transparent 48%),
-    linear-gradient(180deg, #0C2E47 0%, #061827 100%);
+    radial-gradient(ellipse at 18% 50%, rgba(166, 206, 198, 0.28), transparent 50%),
+    radial-gradient(ellipse at 85% 30%, rgba(79, 163, 154, 0.24), transparent 48%),
+    linear-gradient(165deg, #235E83 0%, #174B6E 100%);
   color: var(--white);
 }
 
@@ -837,12 +1015,13 @@ body {
   display: grid;
   gap: 4px;
   padding: clamp(20px, 2.6vw, 28px) clamp(24px, 3vw, 36px);
-  border: 1px solid rgba(166, 206, 198, 0.24);
+  border: 1px solid rgba(166, 206, 198, 0.38);
   border-left: 3px solid var(--gold);
   border-radius: 0 16px 16px 0;
-  background: rgba(15, 61, 94, 0.36);
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 16px 40px rgba(15, 61, 94, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.18);
   font-style: normal;
-  backdrop-filter: blur(10px);
+  backdrop-filter: blur(12px);
 }
 
 .closing-footer__contact .eyebrow {
