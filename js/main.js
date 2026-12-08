@@ -208,8 +208,11 @@ function initFarmJourney() {
       "top-left", "top-right", "top-center", "middle-left", "middle-right", "bottom-left", "bottom-right"
     ];
     const stepIndex = [...activeChapter.querySelectorAll("[data-farm-visual-step]")].indexOf(step);
+    const isSingleHabitatPhoto =
+      step.dataset.farmVisualStep === "habitat-protection" ||
+      step.dataset.farmVisualStep === "habitat-piches";
     sequence.classList.toggle("has-featured-image", Boolean(featuredImage));
-    sequence.classList.toggle("is-conservation-focus", step.dataset.farmVisualStep === "habitat-protection");
+    sequence.classList.toggle("is-conservation-focus", isSingleHabitatPhoto);
     montageImages.forEach((image, index) => {
       const positionIndex = (index + Math.max(0, stepIndex)) % montagePositions.length;
       image.dataset.farmMontage = montagePositions[positionIndex];
@@ -218,7 +221,7 @@ function initFarmJourney() {
       image.setAttribute("aria-hidden", String(!isFeatured));
     });
     if (featuredImage) frame.dataset.farmMontage = featuredImage.dataset.farmMontage;
-    if (step.dataset.farmVisualStep === "habitat-protection") {
+    if (isSingleHabitatPhoto) {
       journey.dataset.farmFocus = "conservation";
     } else {
       delete journey.dataset.farmFocus;
