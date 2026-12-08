@@ -158,6 +158,35 @@ body {
   box-shadow: none;
 }
 
+/* Etapa 04: Vitrina limpia para fotografía de piches sin cubrir las aves */
+.farm-journey__scene .farm-journey__sequence > img.farm-habitat-showcase {
+  inset: 20px;
+  width: calc(100% - 40px);
+  height: calc(100% - 40px);
+  object-fit: contain;
+  filter: drop-shadow(0 22px 48px rgba(15, 61, 94, 0.45));
+}
+
+@media (min-width: 901px) {
+  .farm-journey__scene .farm-journey__sequence > img.farm-habitat-showcase {
+    --container-edge: calc(max(0px, (100vw - var(--container)) / 2) + var(--gutter));
+    top: clamp(22px, 3.4vh, 36px);
+    bottom: clamp(22px, 3.4vh, 36px);
+    left: calc(var(--container-edge) + min(372px, 30vw) + 56px);
+    right: auto;
+    width: calc(100% - (var(--container-edge) * 2) - min(372px, 30vw) - 148px - 80px);
+    height: calc(100% - (clamp(22px, 3.4vh, 36px) * 2));
+  }
+}
+
+@media (max-width: 700px) {
+  .farm-journey__scene .farm-journey__sequence > img.farm-habitat-showcase {
+    inset: 10px;
+    width: calc(100% - 20px);
+    height: calc(100% - 20px);
+  }
+}
+
 /* Etapa 05 y Etapa 09: Recorrido fluido de video por scroll */
 .farm-journey__chapters > li[data-farm-chapter="estuary"] {
   min-height: min(115svh, 1100px);
