@@ -349,5 +349,41 @@ function initFarmJourney() {
   trackScrollChapters(chapters, activateChapter);
 }
 
+function initAutoplayVideos() {
+  const videos = document.querySelectorAll("[data-autoplay-video]");
+  if (!videos.length) return;
+
+  videos.forEach((video) => {
+    if (reducedMotion) {
+      video.controls = true;
+      video.preload = "metadata";
+      return;
+    }
+
+    if (!("IntersectionObserver" in window)) {
+      video.play().catch(() => { video.controls = true; });
+      return;
+    }
+
+    let loaded = false;
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          if (!loaded) {
+            loaded = true;
+            video.load();
+          }
+          video.play().catch(() => { video.controls = true; });
+        } else if (loaded && !video.paused) {
+          video.pause();
+        }
+      });
+    }, { rootMargin: "240px 0px", threshold: 0.15 });
+
+    observer.observe(video);
+  });
+}
+
 initFarmJourney();
 initSensoryWidget();
+initAutoplayVideos();

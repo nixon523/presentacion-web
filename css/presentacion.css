@@ -990,6 +990,186 @@ body {
   }
 }
 
+/* Video aéreo de cierre antes de la hoja corporativa */
+.closing-drone {
+  padding-block: clamp(48px, 6vw, 84px);
+  border-top: 1px solid rgba(166, 206, 198, 0.24);
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(166, 206, 198, 0.28), transparent 56%),
+    linear-gradient(180deg, #215A7E 0%, #1F597C 100%);
+  color: var(--white);
+}
+
+.closing-drone__header {
+  max-width: 720px;
+  margin: 0 auto clamp(24px, 3.2vw, 38px);
+  text-align: center;
+}
+
+.closing-drone__header .eyebrow {
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.closing-drone__header h2 {
+  max-width: none;
+  margin: 0;
+  color: var(--white);
+  font-size: clamp(1.75rem, 3.2vw, 2.75rem);
+}
+
+.closing-drone__header h2 em {
+  color: var(--aqua-light);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  font-weight: 600;
+}
+
+.closing-drone__frame {
+  overflow: hidden;
+  max-width: 1120px;
+  margin: 0 auto;
+  aspect-ratio: 16 / 9;
+  max-height: 74svh;
+  border: 1px solid rgba(166, 206, 198, 0.38);
+  border-radius: clamp(18px, 2.4vw, 28px);
+  background: #184C6C;
+  box-shadow: 0 26px 64px rgba(15, 61, 94, 0.36);
+}
+
+.closing-drone__frame video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Hoja institucional: Empresas del Grupo + Certificaciones en una misma vista */
+.group-sheet {
+  display: flex;
+  min-height: min(100svh, 900px);
+  align-items: center;
+  padding-block: clamp(56px, 7vw, 88px);
+  border-top: 1px solid rgba(166, 206, 198, 0.24);
+  background:
+    radial-gradient(ellipse at 20% 25%, rgba(166, 206, 198, 0.32), transparent 50%),
+    radial-gradient(ellipse at 82% 75%, rgba(79, 163, 154, 0.26), transparent 50%),
+    linear-gradient(165deg, #235F84 0%, #1D5678 100%);
+  color: var(--white);
+}
+
+.group-sheet__inner {
+  display: grid;
+  gap: clamp(28px, 4vh, 44px);
+  text-align: center;
+}
+
+.group-sheet__primary .eyebrow,
+.group-sheet__secondary .eyebrow {
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.group-sheet__primary h2 {
+  max-width: none;
+  margin: 0 0 clamp(22px, 3.4vh, 34px);
+  color: var(--white);
+  font-size: clamp(1.8rem, 3.3vw, 2.8rem);
+}
+
+.group-sheet__primary h2 em {
+  color: var(--aqua-light);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  font-weight: 600;
+}
+
+.group-sheet__companies {
+  display: grid;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2.4vw, 28px);
+}
+
+.group-sheet__certs {
+  display: grid;
+  max-width: 720px;
+  margin: 6px auto 0;
+  padding: 0;
+  list-style: none;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(12px, 1.8vw, 20px);
+}
+
+.group-sheet__card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 18px;
+  background: var(--white);
+  box-shadow: 0 18px 42px rgba(15, 61, 94, 0.24);
+  transition: transform 240ms var(--ease), box-shadow 240ms var(--ease);
+}
+
+.group-sheet__card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 22px 48px rgba(15, 61, 94, 0.32);
+}
+
+.group-sheet__card--company {
+  height: clamp(144px, 19vh, 184px);
+  padding: clamp(16px, 2vw, 24px);
+  border: 1.5px solid rgba(201, 162, 75, 0.45);
+}
+
+.group-sheet__card--cert {
+  height: clamp(78px, 10.5vh, 98px);
+  padding: 12px 16px;
+  border: 1px solid rgba(166, 206, 198, 0.5);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.96);
+}
+
+.group-sheet__card img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.group-sheet__divider {
+  width: min(100%, 420px);
+  height: 1px;
+  margin: 0 auto;
+  background: linear-gradient(90deg, transparent, rgba(166, 206, 198, 0.55), transparent);
+}
+
+@media (max-width: 760px) {
+  .group-sheet {
+    min-height: auto;
+  }
+
+  .group-sheet__companies {
+    grid-template-columns: 1fr;
+    max-width: 340px;
+  }
+
+  .group-sheet__card--company {
+    height: 132px;
+  }
+
+  .group-sheet__certs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 360px;
+  }
+}
+
 /* Cierre institucional y contacto comercial al final del recorrido */
 .closing-footer {
   position: relative;
